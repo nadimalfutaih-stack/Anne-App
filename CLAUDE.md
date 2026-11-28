@@ -13,6 +13,7 @@ Eigenständiges Projekt von Nadim für seine Frau Anne. Hat nichts mit der Wein-
 
 - `prototyp/index.html`: die Web-App „Mein Tag“ (Tagesübersicht aus Annes Apple-Kalender).
 - `docs/index.html`: daraus erzeugt mit `python3 scripts/build-pages.py`; wird über GitHub Pages ausgeliefert: https://nadimalfutaih-stack.github.io/Anne-App/ (Branch `claude/serene-hopper-pbi0tg`, Ordner `/docs`). Nach jeder Änderung an `prototyp/index.html` neu erzeugen.
+- **Repo muss öffentlich bleiben**, sonst schaltet GitHub (kostenloses Konto) die Seite ab → „404 There isn't a GitHub Pages site here“ (passiert am 28.11.2026). Dann: Settings → Danger Zone → Change to public, danach Settings → Pages → Branch `claude/serene-hopper-pbi0tg`, Ordner `/docs` → Save. Nur „Mein Tag“ gehört in dieses Repo; Expedition-Marketing liegt in `meine-expedition-marketing`.
 - Daten kommen vom iPhone-Kurzbefehl „Mein Tag“ über `#d=<Base64>`; eine Zeile pro Termin: `Titel;Start;Ende;Ganztägig;Kalender`. Datumsformat vom iPhone z. B. `20/11/2026, 06:00`. Der Teil nach `#` geht nicht an den Server.
 - Angezeigt werden nur Annes Kalender: Kalender, Privat, Arbeit, Nadim, Unbenannter Kalender (Nadims Standardkalender, mit Anne geteilt; dorthin gehen neue Einträge von seinem iPhone).
 
